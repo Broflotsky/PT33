@@ -23,6 +23,15 @@ const productsToPreLoad: IProduct[] = [
     stock: 10,
   },
   {
+    name: "Piña dorada",
+    price: 500,
+    description: "La piña mas espectacular del mundo mundial.",
+    image:
+      "https://www.apple.com/v/iphone-11/a/images/meta/og__f2j3dwkzna2u.png",
+    categoryId: 1,
+    stock: 10,
+  },
+  {
     name: "MacBook Air",
     price: 999,
     description:
